@@ -1,0 +1,233 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #18212b;
+  color: #f3f5f7;
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  font-family: sans-serif;
+  background: #0f172a;
+  min-height: 100vh;
+  align-items: flex-start;
+  position: relative;
+}
+
+canvas {
+  image-rendering: pixelated;
+  max-width: 100%;
+  height: auto;
+  border: 3px solid #536474;
+}
+
+.panell {
+  width: 280px;
+  flex-shrink: 0;
+  background: #1e293b;
+  color: white;
+  padding: 18px;
+  border-radius: 12px;
+}
+
+.zona-activa {
+  background: #065f46;
+  border: 2px solid #10b981;
+  padding: 14px;
+  border-radius: 8px;
+}
+
+.zona-activa p, .zona-inactiva p {
+  margin: 8px 0 0;
+  color: #a7f3d0;
+}
+
+.zona-inactiva {
+  background: #334155;
+  padding: 14px;
+  border-radius: 8px;
+}
+
+.zona-inactiva p {
+  color: #cbd5e1;
+}
+
+.monitor-mini {
+  margin-top: 14px;
+  padding: 10px;
+  background: #0f172a;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.monitor-mini p {
+  margin: 0;
+  font-size: 13px;
+}
+
+.monitor-contenidor {
+  width: 100%;
+}
+
+.monitor-capcalera {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.monitor-mini video {
+  display: block;
+  width: 100%;
+  border-radius: 5px;
+  background: #000;
+}
+
+.controls-video {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 10px;
+  font-size: 12px;
+}
+
+.controls-video button,
+.boto-tancar {
+  padding: 8px 12px;
+  border: 0;
+  border-radius: 6px;
+  background: #0d9488;
+  color: white;
+  cursor: pointer;
+}
+
+.monitor-mini.monitor-ampliat {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  margin: 0;
+  border-radius: 0;
+  background: rgba(0, 0, 0, 0.82);
+  cursor: default;
+}
+
+.monitor-ampliat .monitor-contenidor {
+  width: min(900px, 95vw);
+  padding: 22px;
+  border: 1px solid #475569;
+  border-radius: 12px;
+  background: #1e293b;
+  color: white;
+}
+
+.monitor-ampliat .monitor-capcalera {
+  margin-bottom: 14px;
+}
+
+.monitor-ampliat video {
+  max-height: 70vh;
+  object-fit: contain;
+}
+
+.monitor-proper {
+  background: #1d4ed8;
+  border: 2px solid #60a5fa;
+  padding: 14px;
+  margin-top: 14px;
+  border-radius: 8px;
+}
+
+.controls {
+  margin-top: 16px;
+  font-size: 12px;
+  color: #94a3b8;
+  line-height: 1.6;
+}
+
+@media (max-width: 950px) {
+  .app {
+    flex-direction: column;
+  }
+
+  .panell {
+    width: 100%;
+  }
+}
+
+
+/* Fase 5: perfil i radar multijugador. */
+.multijugador {
+  padding: 14px;
+  margin-bottom: 14px;
+  border-bottom: 1px solid #475569;
+  background: #263449;
+  border-radius: 8px;
+}
+
+.multijugador h3 {
+  margin-top: 0;
+}
+
+.multijugador fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+
+.multijugador label {
+  display: block;
+  margin: 10px 0;
+}
+
+.multijugador input {
+  display: block;
+  max-width: 100%;
+  margin-top: 5px;
+}
+
+.multijugador ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 0;
+}
+
+.multijugador li {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin: 8px 0;
+}
+
+.led {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #87948e;
+  flex-shrink: 0;
+}
+
+.led.proper {
+  background: #22c55e;
+  box-shadow: 0 0 7px #22c55e;
+}
+
+.tint {
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+  display: inline-block;
+  flex-shrink: 0;
+}
